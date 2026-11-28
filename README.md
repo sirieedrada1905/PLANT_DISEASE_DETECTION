@@ -48,7 +48,26 @@ Users can access the deployed application through the link above.
 - GitHub
 
 ## 📂 Dataset Description
+Dataset Source & Access
 
+The project uses the publicly available PlantVillage dataset for model training and evaluation.
+
+Dataset Source:
+https://www.kaggle.com/datasets/emmarex/plantdisease
+
+The dataset is not included in this GitHub repository because of its large size.
+
+To reproduce the training process:
+
+Download the PlantVillage dataset from the source link.
+
+Extract the dataset files.
+
+Configure the dataset directory using the PLANTVILLAGE_DIR environment variable or the default path specified in config.py.
+
+Run the dataset preparation and training scripts.
+
+Note: The trained model and class-name configuration are already included in this repository, so downloading the dataset is not required just to run the deployed web application.
 The model was trained using the **PlantVillage dataset**.
 
 - Total plant categories: 3
