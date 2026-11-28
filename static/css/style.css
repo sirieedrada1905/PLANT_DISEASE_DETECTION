@@ -1,0 +1,1111 @@
+
+/* =========================================
+   PLANTCARE AI - COMPLETE STYLESHEET
+   Modern Botanical Green Theme
+========================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image:
+        linear-gradient(
+            rgba(245, 250, 243, 0.72),
+            rgba(245, 250, 243, 0.72)
+        ),
+        url("https://images.unsplash.com/photo-1692946573219-2257a4a29cad?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: #263b2c;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Subtle botanical decoration */
+
+body::before {
+    display: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* 2. NAVBAR */
+
+.navbar {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 18px rgba(30, 75, 42, 0.07);
+    backdrop-filter: blur(12px);
+}
+
+.navbar h2,
+.logo {
+    color: #237a43;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #405747;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #23934e;
+}
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(245, 250, 243, 0.55),
+            rgba(245, 250, 243, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1692946573219-2257a4a29cad?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    color: #174d2b;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: #526b58;
+    font-size: 17px;
+}
+
+.hero .subtitle,
+.hero .tagline {
+    color: #29834a;
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: 2px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #237a43;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 9px;
+    font-weight: 650;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 14px rgba(37, 139, 73, 0.16);
+}
+
+.primary-btn:hover {
+    background: #185d32;
+    transform: translateY(-3px);
+}
+
+/* 4. COMMON SECTION STYLING */
+
+section {
+    scroll-margin-top: 85px;
+}
+
+.detection-section,
+.supported-section,
+.about-section {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.section-heading {
+    color: #1c6335;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #687b6d;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* 5. DETECTION SECTION */
+
+.detection-section {
+    background: rgba(255, 255, 255, 0.45);
+}
+
+.detection-section h2 {
+    color: #1c6335;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.detection-section > p {
+    color: #657968;
+    margin-bottom: 30px;
+}
+
+/* 6. UPLOAD CARD */
+
+.upload-card {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(116, 170, 120, 0.20);
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(30, 75, 42, 0.10);
+    transition: box-shadow 0.3s ease;
+}
+
+.upload-card:hover {
+    box-shadow: 0 16px 45px rgba(30, 75, 42, 0.14);
+}
+
+.upload-card h3 {
+    color: #285f39;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.upload-area {
+    border: 2px dashed #9bc9a2;
+    border-radius: 15px;
+    background: #f6fbf5;
+    padding: 38px 20px;
+    margin: 20px 0;
+    transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+    background: #edf8ed;
+    border-color: #399653;
+}
+
+.upload-area p {
+    color: #617b66;
+    margin: 10px 0;
+}
+
+.upload-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.upload-card input[type="file"] {
+    display: none;
+}
+
+/* 7. BUTTONS */
+
+.browse-btn,
+.predict-btn {
+    display: inline-block;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 650;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 14px rgba(37, 139, 73, 0.16);
+}
+
+.browse-btn {
+    background: #e5f3e7;
+    color: #216d38;
+    border: 1px solid #a9d3af;
+}
+
+.browse-btn:hover {
+    background: #d5ecd9;
+    transform: translateY(-2px);
+}
+
+.predict-btn {
+    background: #237a43;
+    color: white;
+    margin-top: 18px;
+}
+
+.predict-btn:hover:not(:disabled) {
+    background: #185d32;
+    transform: translateY(-2px);
+}
+
+.predict-btn:disabled {
+    background: #9aaf9e;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.remove-btn {
+    background: #fff0ee;
+    color: #c34d43;
+    border: 1px solid #f0c4bf;
+    border-radius: 7px;
+    padding: 8px 15px;
+    margin-top: 12px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+    background: #ffe1dd;
+}
+
+/* 8. IMAGE PREVIEW */
+
+.preview-container {
+    margin: 22px auto;
+    text-align: center;
+}
+
+.preview-container img,
+#imagePreview {
+    display: block;
+    max-width: 100%;
+    max-height: 300px;
+    margin: 0 auto;
+    object-fit: contain;
+    border-radius: 12px;
+    border: 1px solid #dceade;
+    box-shadow: 0 5px 18px rgba(30, 75, 42, 0.08);
+}
+
+/* 9. LOADING AND ERROR MESSAGES */
+
+#loadingMessage,
+.loading-message {
+    color: #287a43;
+    font-weight: 650;
+    margin: 18px 0;
+}
+
+#errorMessage,
+.error-message {
+    color: #c0392b;
+    background: #fff0ee;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* 10. RESULT CARD */
+
+.result-card {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: left;
+    background: linear-gradient(135deg, #f3faf2, #ffffff);
+    border: 1px solid #dcebdd;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(30, 75, 42, 0.08);
+}
+
+.result-card h3 {
+    color: #216d38;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.result-card p {
+    color: #536a58;
+    margin: 10px 0;
+}
+
+.result-card strong {
+    color: #285f39;
+}
+
+#diseaseName {
+    color: #237a43;
+    font-weight: 750;
+}
+
+#diseaseStatus {
+    font-weight: 700;
+}
+
+#confidenceValue {
+    color: #237a43;
+    font-weight: 750;
+}
+
+.confidence-container {
+    margin: 18px 0;
+}
+
+.confidence-bar {
+    width: 100%;
+    height: 12px;
+    background: #e2eee3;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 9px;
+}
+
+#confidenceBar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #54a96a, #237a43);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+/* Top predictions */
+
+#topPredictions {
+    margin-top: 15px;
+}
+
+#topPredictions p {
+    padding: 9px 12px;
+    background: #edf6ed;
+    border-radius: 7px;
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+/* 11. SUPPORTED PLANTS */
+
+.supported-section {
+    background:
+        radial-gradient(ellipse at 15% 50%, rgba(125, 185, 120, 0.12), transparent 35%),
+        #edf7ef;
+}
+
+.supported-section h2 {
+    color: #1c6335;
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.plant-container,
+.plants-container,
+.plant-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 950px;
+    margin: 35px auto;
+}
+
+.plant-card {
+    background: white;
+    padding: 30px 20px;
+    border: 1px solid rgba(116, 170, 120, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(30, 75, 42, 0.05);
+    transition: all 0.3s ease;
+}
+
+.plant-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(30, 75, 42, 0.12);
+}
+
+.plant-card h3 {
+    color: #286b3d;
+    font-size: 21px;
+    margin: 12px 0 5px;
+}
+
+.plant-card p {
+    color: #738477;
+    font-size: 14px;
+}
+
+.plant-icon {
+    font-size: 42px;
+}
+
+.supported-note {
+    max-width: 850px;
+    margin: 25px auto 0;
+    color: #6b7d6e;
+    font-size: 14px;
+}
+
+/* 12. ABOUT SECTION */
+
+.about-section {
+    background: #f8fcf7;
+}
+
+.about-section h2 {
+    color: #1c6335;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #647969;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* 13. FOOTER */
+
+footer {
+    background: #174d2b;
+    color: #e8f4e9;
+    padding: 35px 7%;
+    text-align: center;
+}
+
+footer h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #c7dfcb;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* 14. HIDDEN ELEMENTS */
+
+[hidden] {
+    display: none !important;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* 15. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .hero {
+        padding: 75px 5%;
+    }
+
+    .detection-section,
+    .supported-section,
+    .about-section {
+        padding: 60px 5%;
+    }
+
+    .plant-container,
+    .plants-container,
+    .plant-grid {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 65px 6%;
+        background: linear-gradient(135deg, #e2f3e4, #f5fbf3);
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section-heading,
+    .detection-section h2,
+    .supported-section h2 {
+        font-size: 28px;
+    }
+
+    .upload-card {
+        padding: 22px 16px;
+    }
+
+    .upload-area {
+        padding: 28px 12px;
+    }
+
+    .plant-container,
+    .plants-container,
+    .plant-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .result-card {
+        padding: 22px 16px;
+    }
+
+    body::before {
+        opacity: 0.4;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .browse-btn,
+    .predict-btn {
+        width: 100%;
+    }
+}
+
+/* VIEW REMEDIES BUTTON */
+
+.remedies-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #2e8b57, #176b3a);
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(46, 139, 87, 0.25);
+    transition: all 0.3s ease;
+}
+
+.remedies-btn:hover {
+    background: linear-gradient(135deg, #176b3a, #10552d);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(46, 139, 87, 0.35);
+}
+
+.remedies-btn:active {
+    transform: scale(0.97);
+}
+
+.remedies-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =================================
+   BEAUTIFUL REMEDIES SECTION
+================================= */
+
+.remedies-container {
+    margin-top: 35px;
+    padding: 30px;
+    background: linear-gradient(145deg, #f1f9f2, #e7f3e9);
+    border: 1px solid #d5e9d8;
+    border-radius: 22px;
+    animation: remediesAppear 0.6s ease;
+}
+
+@keyframes remediesAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.remedies-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.remedies-leaf {
+    font-size: 38px;
+}
+
+.remedies-header .tagline {
+    color: #398653;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+
+.remedies-header h2 {
+    color: #205b35;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.remedies-header h3 {
+    display: inline-block;
+    padding: 9px 20px;
+    margin: 8px 0;
+    background: #d8efdc;
+    color: #24713d;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.remedies-header > p:last-child {
+    color: #66816b;
+    font-size: 14px;
+}
+
+.remedy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.remedy-card {
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e0eee2;
+    border-radius: 17px;
+    box-shadow: 0 5px 15px rgba(37, 94, 51, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.remedy-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(37, 94, 51, 0.12);
+}
+
+.remedy-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9f6eb;
+    border-radius: 14px;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.remedy-card h3 {
+    color: #28633a;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.remedy-card p {
+    color: #536a58;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.remedy-card ul {
+    padding-left: 20px;
+    color: #536a58;
+}
+
+.remedy-card li {
+    padding-left: 4px;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.remedy-card li::marker {
+    color: #399456;
+}
+
+.remedies-header,
+.remedy-card,
+.remedy-footer {
+    overflow-wrap: anywhere;
+}
+
+.remedy-footer {
+    text-align: center;
+    color: #39764a;
+    font-size: 13px;
+    margin-top: 25px;
+    padding: 15px;
+    background: #e2f1e4;
+    border-radius: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .remedies-container {
+        padding: 18px;
+    }
+
+    .remedy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .remedies-header h2 {
+        font-size: 21px;
+    }
+
+    .remedy-card {
+        padding: 20px;
+    }
+}
+
+/* ==========================================
+   PLANTCARE AI - PREMIUM BOTANICAL ENHANCEMENT
+   Existing design preserved
+========================================== */
+
+/* GLOBAL POLISH */
+:root {
+    --forest: #174d2b;
+    --green: #237a43;
+    --sage: #eaf4e9;
+    --cream: #f8fbf5;
+    --soft-shadow: 0 12px 35px rgba(30, 75, 42, 0.10);
+}
+
+body {
+    background-color: var(--cream);
+    background-blend-mode: normal;
+    background-position: center;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(255, 255, 255, 0.88);
+    border-bottom: 1px solid rgba(105, 155, 110, 0.16);
+    box-shadow: 0 5px 25px rgba(25, 75, 38, 0.08);
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.navbar h2,
+.logo {
+    letter-spacing: -0.7px;
+}
+
+.nav-links a {
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -7px;
+    background: #399456;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 510px;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content {
+    padding: 38px 32px;
+    border-radius: 25px;
+    background: rgba(250, 253, 248, 0.58);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 15px 45px rgba(30, 75, 42, 0.08);
+}
+
+.hero h1 {
+    letter-spacing: -1.5px;
+    text-shadow: 0 2px 12px rgba(255,255,255,0.35);
+}
+
+.hero p {
+    line-height: 1.85;
+}
+
+/* SECTION HEADINGS */
+.section-heading,
+.detection-section h2,
+.supported-section h2,
+.about-section h2 {
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+}
+
+.section-description {
+    line-height: 1.8;
+}
+
+/* DETECTION SECTION */
+.detection-section {
+    background: rgba(247, 251, 246, 0.78);
+}
+
+/* UPLOAD CARD */
+.upload-card {
+    max-width: 680px;
+    padding: 40px;
+    border: 1px solid rgba(91, 151, 99, 0.22);
+    border-radius: 24px;
+    box-shadow: var(--soft-shadow);
+}
+
+.upload-card h3 {
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+.upload-area {
+    border: 2px dashed #8dbb96;
+    border-radius: 19px;
+    padding: 45px 22px;
+    background: linear-gradient(145deg, #f8fcf6, #edf7ed);
+}
+
+.upload-area:hover {
+    border-color: #278449;
+    background: #edf7ed;
+    transform: translateY(-2px);
+}
+
+.upload-icon {
+    font-size: 48px;
+}
+
+/* BUTTON ENHANCEMENTS */
+.primary-btn,
+.browse-btn,
+.predict-btn,
+.remedies-btn {
+    border-radius: 12px;
+    letter-spacing: 0.2px;
+}
+
+.primary-btn:hover,
+.browse-btn:hover,
+.predict-btn:hover:not(:disabled),
+.remedies-btn:hover:not(:disabled) {
+    box-shadow: 0 9px 22px rgba(35, 122, 67, 0.22);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #8dbb96;
+    outline-offset: 4px;
+}
+
+/* IMAGE PREVIEW */
+.preview-container img,
+#imagePreview {
+    border-radius: 17px;
+    border: 2px solid #dcebdd;
+    box-shadow: 0 10px 28px rgba(30, 75, 42, 0.12);
+}
+
+/* RESULT CARD */
+.result-card {
+    max-width: 680px;
+    padding: 35px;
+    border: 1px solid #d6e8d8;
+    border-radius: 23px;
+    box-shadow: var(--soft-shadow);
+    background: linear-gradient(145deg, #f4faf2, #ffffff);
+}
+
+.result-card h3 {
+    font-size: 25px;
+    letter-spacing: -0.5px;
+}
+
+#topPredictions p {
+    border: 1px solid #e0eee1;
+    border-radius: 10px;
+    padding: 12px 15px;
+}
+
+/* SUPPORTED PLANTS */
+.supported-section {
+    border-top: 1px solid #e0ede0;
+    border-bottom: 1px solid #e0ede0;
+}
+
+.plant-card {
+    border-radius: 20px;
+    padding: 32px 22px;
+    box-shadow: 0 8px 25px rgba(30, 75, 42, 0.07);
+}
+
+.plant-card:hover {
+    border-color: #b9d8bc;
+    transform: translateY(-7px);
+}
+
+/* ABOUT SECTION */
+.about-section {
+    background: rgba(248, 252, 247, 0.92);
+}
+
+.about-section p {
+    line-height: 1.95;
+}
+
+/* REMEDIES SECTION */
+.remedies-container {
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(30, 75, 42, 0.07);
+}
+
+.remedy-card {
+    border-radius: 19px;
+    border: 1px solid #dcebdd;
+}
+
+.remedy-card:hover {
+    border-color: #b8d7bc;
+    transform: translateY(-6px);
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(135deg, #174d2b, #103c22);
+    padding: 42px 7%;
+}
+
+footer h3 {
+    letter-spacing: -0.5px;
+}
+
+/* SMOOTH INTERACTIONS */
+.primary-btn,
+.browse-btn,
+.predict-btn,
+.remedies-btn,
+.plant-card,
+.remedy-card,
+.upload-card {
+    transition: all 0.3s ease;
+}
+
+/* MOBILE POLISH */
+@media (max-width: 700px) {
+    .hero-content {
+        padding: 25px 17px;
+        border-radius: 19px;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .upload-card {
+        padding: 24px 17px;
+    }
+
+    .result-card {
+        padding: 23px 17px;
+    }
+
+    .remedies-container {
+        padding: 20px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+body {
+    outline: 5px solid red !important;
+}

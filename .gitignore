@@ -1,0 +1,26 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.zip
+dataset_split/
+PlantVillage/
+external_test_verified/
+external_test/
+.DS_Store
+
+# Dataset source and temporary files
+PlantDoc_source/
+check_potato_labels.py
+make_contact_sheet.py
+potato_early_contact_sheet.jpg
+potato_early_label_review.csv
+test123.txt
+test_leaf*.JPG
+test_leaf*.png
+
+# Old model versions
+models/plant_disease_model.keras
+models/plant_disease_model_backup.keras
+models/plant_disease_model_v1.keras
